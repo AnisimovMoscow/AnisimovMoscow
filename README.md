@@ -5,7 +5,7 @@
 
 ## 👨‍💻 Обо мне
 
-<img src="https://github.com/user-attachments/assets/1acc595c-068e-451c-8226-831ed4f3ecf9" width="320" align="right" alt="Гофер с падел-ракеткой и мячом" />
+<img src="https://github.com/user-attachments/assets/1acc595c-068e-451c-8226-831ed4f3ecf9" width="200" align="right" alt="Гофер с падел-ракеткой и мячом" />
 
 Разрабатываю backend-системы на Go, в основном микросервисные и высоконагруженные.
 
